@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+.pytest_cache/
+*.py[cod]
+*.safetensors
+*.bin
+*.pt
+*.log
+.env*
+results/
+model-cache/
